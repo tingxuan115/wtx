@@ -1,19 +1,19 @@
 {
   "schemaVersion": "fedpath.fedwatch-current-manifest.v1",
-  "snapshot_id": "fedwatch-community-current-2026-12-11",
+  "snapshot_id": "fedwatch-community-current-2026-12-14",
   "source": "public CME ZQ settlement + public FRED CSV",
   "source_url": "https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/305/FUT",
   "fred_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
-  "observation_as_of": "2026-12-11",
-  "retrieved_at": "2026-12-14T14:11:08Z",
+  "observation_as_of": "2026-12-14",
+  "retrieved_at": "2026-12-15T13:57:54Z",
   "quality_mode": "exploratory_zq_approximation",
   "strict_pit": false,
   "status": "available",
-  "stale_after": "2026-12-14",
+  "stale_after": "2026-12-17",
   "current_effr_observation": "2026-12-11",
-  "target_range_observation": "2026-12-11",
+  "target_range_observation": "2026-12-14",
   "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT.",
   "official_fedwatch_api": false,
   "last_good_snapshot": true,
-  "output_sha256": "35e375e272f2e1c2d889d5fbf007d3b54b62c145e7522b8279b6de8db797a2ee"
+  "output_sha256": "060d7598640faa1e8178509e376f82d51eb16b8d767d9598e8af405dda26e785"
 }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": "fedpath.fedwatch-web-current.v2",
-  "snapshot_id": "fedwatch-community-current-2026-12-11",
-  "observation_as_of": "2026-12-11",
-  "retrieved_at": "2026-12-14T14:11:08Z",
+  "snapshot_id": "fedwatch-community-current-2026-12-14",
+  "observation_as_of": "2026-12-14",
+  "retrieved_at": "2026-12-15T13:57:54Z",
   "source_url": "https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/305/FUT",
   "source_kind": "community_zq",
   "source_label": "Community ZQ settlement approximation",
   "quality_mode": "exploratory_zq_approximation",
   "strict_pit": false,
   "status": "available",
-  "stale_after": "2026-12-14",
+  "stale_after": "2026-12-17",
   "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT.",
   "meeting": {
     "meeting_date": "2027-01-27",
@@ -20,7 +20,7 @@
       "upper_bps": 425
     },
     "ease": 0.0,
-    "no_change": 0.19629629629630685,
-    "hike": 0.8037037037036932
+    "no_change": 0.17333333333336398,
+    "hike": 0.826666666666636
   }
 }
