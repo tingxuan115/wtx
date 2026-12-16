@@ -5,15 +5,15 @@
   "source_url": "https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/305/FUT",
   "fred_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "observation_as_of": "2026-12-14",
-  "retrieved_at": "2026-12-15T13:57:54Z",
+  "retrieved_at": "2026-12-16T08:36:04Z",
   "quality_mode": "exploratory_zq_approximation",
   "strict_pit": false,
   "status": "available",
   "stale_after": "2026-12-17",
-  "current_effr_observation": "2026-12-11",
+  "current_effr_observation": "2026-12-14",
   "target_range_observation": "2026-12-14",
   "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT.",
   "official_fedwatch_api": false,
   "last_good_snapshot": true,
-  "output_sha256": "060d7598640faa1e8178509e376f82d51eb16b8d767d9598e8af405dda26e785"
+  "output_sha256": "ff0c3ca0f5e0c3901040936aad08b754b3960dd6a93a4895abe2e502a2129e92"
 }
