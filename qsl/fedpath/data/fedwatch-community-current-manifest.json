@@ -8,12 +8,15 @@
   "retrieved_at": "2026-12-18T22:00:58Z",
   "quality_mode": "exploratory_zq_approximation",
   "strict_pit": false,
-  "status": "available",
+  "status": "stale",
   "stale_after": "2026-12-20",
   "current_effr_observation": "2026-12-17",
   "target_range_observation": "2026-12-17",
   "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT.",
   "official_fedwatch_api": false,
   "last_good_snapshot": true,
-  "output_sha256": "0235d546c7341c14663ea2dbb9a48fde9f940d372e216d3ee660bbe4dd64ce1c"
+  "output_sha256": "a55ab85cfb1bd9a0a7351892ccbb761ce48e4f3fea3b265c94e540121f41ad00",
+  "refresh_attempted_at": "2026-12-19T05:15:58Z",
+  "last_refresh_error": "FRED EFFR returned HTTP 403",
+  "fallback": "Last successful community snapshot retained; no replacement data was written."
 }
