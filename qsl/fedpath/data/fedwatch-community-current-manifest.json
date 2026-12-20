@@ -16,7 +16,7 @@
   "official_fedwatch_api": false,
   "last_good_snapshot": true,
   "output_sha256": "6728c4fbc10718828ea9392f45ed548d8511089a3bd44056f3aff1a0743916b3",
-  "refresh_attempted_at": "2026-12-20T05:04:56Z",
+  "refresh_attempted_at": "2026-12-20T12:21:37Z",
   "last_refresh_error": "FRED EFFR returned HTTP 403",
   "fallback": "Last successful community snapshot retained; no replacement data was written."
 }
