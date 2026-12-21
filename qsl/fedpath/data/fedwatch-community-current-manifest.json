@@ -15,8 +15,8 @@
   "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT.",
   "official_fedwatch_api": false,
   "last_good_snapshot": true,
-  "output_sha256": "6728c4fbc10718828ea9392f45ed548d8511089a3bd44056f3aff1a0743916b3",
-  "refresh_attempted_at": "2026-12-20T21:38:48Z",
-  "last_refresh_error": "FRED EFFR returned HTTP 403",
+  "output_sha256": "209d5b6f32e7470d5eb98f02010b9c534bbca09de42813793af4885b58d3fe31",
+  "refresh_attempted_at": "2026-12-21T05:43:28Z",
+  "last_refresh_error": "FRED DFEDTARU returned HTTP 403",
   "fallback": "Last successful community snapshot retained; no replacement data was written."
 }

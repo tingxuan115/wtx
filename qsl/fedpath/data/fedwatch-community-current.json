@@ -10,7 +10,7 @@
   "strict_pit": false,
   "status": "stale",
   "stale_after": "2026-12-21",
-  "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT. Last automatic refresh failed: FRED EFFR returned HTTP 403",
+  "warning": "Derived from public CME ZQ settlement data, public FRED observations, and the checked-in FOMC calendar. Not official CME FedWatch/QuikStrike; not an API response and not strict PIT. Last automatic refresh failed: FRED DFEDTARU returned HTTP 403",
   "meeting": {
     "meeting_date": "2027-01-27",
     "contract": "ZQF7",
@@ -23,5 +23,5 @@
     "no_change": 0.15037037037042467,
     "hike": 0.8496296296295753
   },
-  "refresh_error": "FRED EFFR returned HTTP 403"
+  "refresh_error": "FRED DFEDTARU returned HTTP 403"
 }
